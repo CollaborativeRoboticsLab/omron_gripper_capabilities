@@ -3,5 +3,10 @@
 name: OmronGripperCommandRunner
 spec_type: semantic_interface
 spec_version: 1.2
-description: "Commands the Omron soft two-finger gripper by position and effort."
+description: "Commands the Omron soft two-finger gripper through the shared gripper action endpoint."
 redefines: gripper_capabilities/GripperCommandRunner
+interface:
+  actions:
+    "/gripper_command":
+      type: "control_msgs::action::GripperCommand"
+      description: "Soft two-finger gripper position and effort command action."

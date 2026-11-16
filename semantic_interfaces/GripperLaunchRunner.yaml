@@ -5,3 +5,8 @@ spec_type: semantic_interface
 spec_version: 1.2
 description: "Launches the Omron soft two-finger gripper stack."
 redefines: gripper_capabilities/GripperLaunchRunner
+interface:
+  actions:
+    "/gripper_command":
+      type: "control_msgs::action::GripperCommand"
+      description: "Action endpoint used to verify gripper stack readiness."

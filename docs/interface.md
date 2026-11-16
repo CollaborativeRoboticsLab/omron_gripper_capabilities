@@ -24,7 +24,7 @@ Output Parameters:
 
 ## GripperStateRunner
 
-This runner reads the current gripper articulation from `/joint_states` and emits vectors directly.
+This runner reads the current gripper articulation from `/gripper_joint_states` and emits vectors directly.
 
 Input Parameters:
 
