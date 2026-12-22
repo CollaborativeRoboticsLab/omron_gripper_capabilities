@@ -27,7 +27,8 @@ The example plans use `position="0.08"` for open and `position="0.0"` for closed
 flowchart LR
 	G["gripper_capabilities<br/>Generic gripper interfaces and runners"]
 	O["omron_gripper_capabilities<br/>Omron gripper semantics and launch"]
-	G -->|"specializes"| O
+	M["omron_moma_capabilities<br/>MoMa gripper semantics"]
+	G -->|"redefined by"| O -->|"redefined by"| M
 ```
 
 ## Build
